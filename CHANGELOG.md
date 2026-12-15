@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.6.1](https://github.com/knowii-oss/obsidian-knowii-community/compare/1.6.0...1.6.1) (2026-12-15)
+
+### Fixed
+
+- Lists keep their bullets when you export a note to PDF. The plugin's styles reset some of Obsidian's own styles. Now they apply only to the plugin itself.
+
 ## [1.6.0](https://github.com/knowii-oss/obsidian-knowii-community/compare/1.5.1...1.6.0) (2026-10-03)
 
 ### Share your session with your phone and tablet
@@ -111,6 +117,7 @@ behaves.
 
 * open the Knowii community in a pane inside Obsidian ([6378940](https://github.com/knowii-oss/obsidian-knowii-community/commit/63789405b26aa8423414b6714950546ada6d6db6))
 * use the Knowii logo as the plugin icon ([1b6cf87](https://github.com/knowii-oss/obsidian-knowii-community/commit/1b6cf877e687ad4853f899a8213bc124bc1077f5))
+
 
 
 
