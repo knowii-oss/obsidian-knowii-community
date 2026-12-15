@@ -44,6 +44,10 @@ Saving a post or thread whose note already exists opens the existing note: it ma
 
 Probing or testing writes (posts, messages) uses drafts or rooms nobody else is in. On 2026-09-23 an empty test message was accepted by the community in a real conversation and had to be deleted.
 
+## Styles
+
+- **The stylesheet styles only this plugin.** Obsidian loads `styles.css` into the whole app, so it must contain no global reset and no bare utility class. `scripts/styles.spec.ts` enforces this on the built file.
+
 ## Documentation Guidelines
 
 When a new business rule is mentioned:

@@ -1,4 +1,17 @@
-@import 'tailwindcss';
+/* Tailwind's theme and utilities only, never `@import 'tailwindcss'`.
+
+   Obsidian loads this file into the whole app. The full import ships Preflight,
+   Tailwind's global reset, which removes the list markers from the PDF export
+   of every note.
+
+   `source(none)` stops Tailwind from scanning the repository. A scan emits every
+   utility name it finds, such as `.table` or `.hidden`, as an app-wide rule. So a
+   utility class on an element in TypeScript does nothing here: give the element a
+   plugin-prefixed class and use `@apply` below.
+
+   `theme(inline reference)` keeps Tailwind's variables out of `:root`. */
+@import 'tailwindcss/theme.css' layer(theme) theme(inline reference);
+@import 'tailwindcss/utilities.css' layer(utilities) source(none);
 
 /* ========================================
    SUPPORT & UI SECTIONS
@@ -801,4 +814,10 @@
 
 .is-phone .knowii-community-whats-new-body .knowii-community-whats-new-links .setting-item {
     flex-wrap: wrap;
+}
+
+/* The browser's own margins stay off in this plugin's screens. `:where()` has no
+   specificity, so every other rule still wins. */
+:where(.knowii-community-card, .knowii-community-confirm, .knowii-community-compose) :where(p) {
+    @apply m-0;
 }
